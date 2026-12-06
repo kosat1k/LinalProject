@@ -1,0 +1,388 @@
+{
+  "params": {
+    "_comment": "Исходные данные проекта «Параболическая антенна: фокус и отражение сигнала»",
+    "antenna": {
+      "D_m": 2.4,
+      "f_m": 0.9,
+      "f_over_D": 0.375,
+      "frequency_GHz": 11.0,
+      "wavelength_m": 0.027254
+    },
+    "surface": "z = (x^2 + y^2) / (4f), фокус F = (0, 0, f), директриса z = -f",
+    "incident_beam": {
+      "start_plane_z_m": 3.0,
+      "n_rays_diameter": 21,
+      "description": "Плоский фронт, падающий вдоль -Oz (или под углом наклона alpha к оси)"
+    },
+    "experiments": {
+      "tilt_deg": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        3.0
+      ],
+      "slope_error_mrad": [
+        0.0,
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        5.0
+      ],
+      "surface_error_rms_mm": [
+        0.0,
+        0.3,
+        0.6,
+        1.0,
+        1.5,
+        2.0,
+        3.0
+      ],
+      "f_over_D_scan": [
+        0.25,
+        0.3,
+        0.375,
+        0.45,
+        0.6,
+        0.8,
+        1.0
+      ],
+      "classification_eps": "коэффициент при z^2 в уравнении x^2 - 4 f z + eps z^2 = 0"
+    },
+    "test_vectors": {
+      "a": [
+        1.0,
+        2.0,
+        2.0
+      ],
+      "b": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "c": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "random_seed": 20261206
+  },
+  "exp1_focus": {
+    "n_rays": 317,
+    "max_distance_focus_to_reflected_line_m": 5.721958498152798e-16,
+    "max_angle_mismatch_deg": 9.54166404439055e-14,
+    "max_triple_product": 5.551115123125783e-17,
+    "sample": [
+      {
+        "M": [
+          -1.2,
+          0.0,
+          0.3999999999999999
+        ],
+        "rho_to_focus": 1.665334536937735e-16,
+        "angle_in_deg": 33.690067525979785,
+        "angle_out_deg": 33.690067525979785,
+        "triple": 0.0
+      },
+      {
+        "M": [
+          -1.08,
+          -0.48,
+          0.3879999999999999
+        ],
+        "rho_to_focus": 6.206335383118183e-17,
+        "angle_in_deg": 33.288523134306146,
+        "angle_out_deg": 33.288523134306146,
+        "triple": 0.0
+      },
+      {
+        "M": [
+          -1.08,
+          -0.3599999999999999,
+          0.3599999999999999
+        ],
+        "rho_to_focus": 8.326672684688674e-17,
+        "angle_in_deg": 32.31153323742385,
+        "angle_out_deg": 32.31153323742385,
+        "triple": 2.7755575615628914e-17
+      },
+      {
+        "M": [
+          -1.08,
+          -0.24,
+          0.33999999999999986
+        ],
+        "rho_to_focus": 6.359601310784502e-17,
+        "angle_in_deg": 31.576393336997814,
+        "angle_out_deg": 31.576393336997814,
+        "triple": 1.3877787807814457e-17
+      },
+      {
+        "M": [
+          -1.08,
+          -0.1200000000000001,
+          0.32799999999999985
+        ],
+        "rho_to_focus": 3.3450938666784596e-16,
+        "angle_in_deg": 31.119058788415018,
+        "angle_out_deg": 31.119058788415018,
+        "triple": 6.938893903907228e-18
+      }
+    ]
+  },
+  "exp2_path": {
+    "n_rays": 317,
+    "theoretical_m": 3.9,
+    "mean_m": 3.9000000000000004,
+    "spread_m": 1.3322676295501878e-15,
+    "spread_in_wavelengths": 4.8883379670880894e-14
+  },
+  "exp3_tilt": {
+    "beamwidth_hpbw_deg": 0.6636541493110569,
+    "table": [
+      {
+        "tilt_deg": 0.0,
+        "rms_spot_radius_mm": 3.279351056271985e-13,
+        "spot_center_x_mm": -1.514736461042209e-14,
+        "paraxial_shift_mm": 0.0,
+        "rms_in_wavelengths": 1.2032549557026436e-14
+      },
+      {
+        "tilt_deg": 0.25,
+        "rms_spot_radius_mm": 2.7140855564349677,
+        "spot_center_x_mm": 6.43005257016472,
+        "paraxial_shift_mm": 3.92701573863141,
+        "rms_in_wavelengths": 0.0995848520009895
+      },
+      {
+        "tilt_deg": 0.5,
+        "rms_spot_radius_mm": 5.42395407493495,
+        "spot_center_x_mm": 12.858139052300773,
+        "paraxial_shift_mm": 7.85418101168291,
+        "rms_in_wavelengths": 0.1990149730290948
+      },
+      {
+        "tilt_deg": 1.0,
+        "rms_spot_radius_mm": 10.856550127880105,
+        "spot_center_x_mm": 25.717326353272924,
+        "paraxial_shift_mm": 15.709558435395829,
+        "rms_in_wavelengths": 0.39834703632054397
+      },
+      {
+        "tilt_deg": 1.5,
+        "rms_spot_radius_mm": 16.348941000842228,
+        "spot_center_x_mm": 38.59542623181478,
+        "paraxial_shift_mm": 23.56732941226824,
+        "rms_in_wavelengths": 0.5998730828811267
+      },
+      {
+        "tilt_deg": 2.0,
+        "rms_spot_radius_mm": 21.952686478399603,
+        "spot_center_x_mm": 51.51047752473186,
+        "paraxial_shift_mm": 31.42869254257296,
+        "rms_in_wavelengths": 0.8054849371981949
+      },
+      {
+        "tilt_deg": 3.0,
+        "rms_spot_radius_mm": 31.923364331615982,
+        "spot_center_x_mm": 76.45961904802554,
+        "paraxial_shift_mm": 47.16700135473709,
+        "rms_in_wavelengths": 1.1713276704929911
+      }
+    ]
+  },
+  "exp4_slope_error": [
+    {
+      "slope_error_mrad": 0.0,
+      "rms_spot_radius_mm": 3.2863401955975886e-13,
+      "rms_in_wavelengths": 1.205819401041164e-14
+    },
+    {
+      "slope_error_mrad": 0.5,
+      "rms_spot_radius_mm": 1.533588184651205,
+      "rms_in_wavelengths": 0.05627020564508714
+    },
+    {
+      "slope_error_mrad": 1.0,
+      "rms_spot_radius_mm": 3.239948460176529,
+      "rms_in_wavelengths": 0.11887974096193327
+    },
+    {
+      "slope_error_mrad": 2.0,
+      "rms_spot_radius_mm": 6.142202649273468,
+      "rms_in_wavelengths": 0.2253688504173137
+    },
+    {
+      "slope_error_mrad": 3.0,
+      "rms_spot_radius_mm": 9.91150957525021,
+      "rms_in_wavelengths": 0.36367173901996813
+    },
+    {
+      "slope_error_mrad": 5.0,
+      "rms_spot_radius_mm": 17.495665509772877,
+      "rms_in_wavelengths": 0.6419485400224876
+    }
+  ],
+  "exp5_surface_error": [
+    {
+      "surface_rms_mm": 0.0,
+      "path_rms_mm": 3.927954337262082e-13,
+      "phase_rms_deg": 5.1884624694149465e-12,
+      "gain_factor_ruze": 1.0,
+      "gain_loss_dB": 0.0
+    },
+    {
+      "surface_rms_mm": 0.3,
+      "path_rms_mm": 0.5227107159379638,
+      "phase_rms_deg": 6.904522555869486,
+      "gain_factor_ruze": 0.9810480674329662,
+      "gain_loss_dB": 0.0830971374109556
+    },
+    {
+      "surface_rms_mm": 0.6,
+      "path_rms_mm": 1.1273049454303774,
+      "phase_rms_deg": 14.890650192813379,
+      "gain_factor_ruze": 0.9263202249290102,
+      "gain_loss_dB": 0.3323885496438224
+    },
+    {
+      "surface_rms_mm": 1.0,
+      "path_rms_mm": 1.7085145479319035,
+      "phase_rms_deg": 22.567888649573835,
+      "gain_factor_ruze": 0.8084810613995428,
+      "gain_loss_dB": 0.9233015267883959
+    },
+    {
+      "surface_rms_mm": 1.5,
+      "path_rms_mm": 2.7210037755679566,
+      "phase_rms_deg": 35.94192996273811,
+      "gain_factor_ruze": 0.6198079820000292,
+      "gain_loss_dB": 2.0774284352738905
+    },
+    {
+      "surface_rms_mm": 2.0,
+      "path_rms_mm": 3.695087689986741,
+      "phase_rms_deg": 48.80867279647856,
+      "gain_factor_ruze": 0.4272473760788484,
+      "gain_loss_dB": 3.6932061071535838
+    },
+    {
+      "surface_rms_mm": 3.0,
+      "path_rms_mm": 5.207345623023728,
+      "phase_rms_deg": 68.78419403715203,
+      "gain_factor_ruze": 0.14758039195792724,
+      "gain_loss_dB": 8.309713741095562
+    }
+  ],
+  "exp6_f_over_D": [
+    {
+      "f_over_D": 0.25,
+      "f_m": 0.6,
+      "rim_angle_deg": 90.0,
+      "depth_m": 0.6
+    },
+    {
+      "f_over_D": 0.3,
+      "f_m": 0.72,
+      "rim_angle_deg": 79.6111421845304,
+      "depth_m": 0.5
+    },
+    {
+      "f_over_D": 0.375,
+      "f_m": 0.8999999999999999,
+      "rim_angle_deg": 67.38013505195958,
+      "depth_m": 0.4
+    },
+    {
+      "f_over_D": 0.45,
+      "f_m": 1.08,
+      "rim_angle_deg": 58.10920819815429,
+      "depth_m": 0.3333333333333333
+    },
+    {
+      "f_over_D": 0.6,
+      "f_m": 1.44,
+      "rim_angle_deg": 45.23972989608085,
+      "depth_m": 0.25
+    },
+    {
+      "f_over_D": 0.8,
+      "f_m": 1.92,
+      "rim_angle_deg": 34.70804927252264,
+      "depth_m": 0.1875
+    },
+    {
+      "f_over_D": 1.0,
+      "f_m": 2.4,
+      "rim_angle_deg": 28.072486935852947,
+      "depth_m": 0.15
+    }
+  ],
+  "exp7_classification": {
+    "base_equation": "x^2 - 4 f z = 0",
+    "A": 1.0,
+    "B": 0.0,
+    "C_base": 0.0,
+    "table": [
+      {
+        "eps": -0.2,
+        "discriminant": 0.8,
+        "type": "гипербола"
+      },
+      {
+        "eps": -0.1,
+        "discriminant": 0.4,
+        "type": "гипербола"
+      },
+      {
+        "eps": -0.01,
+        "discriminant": 0.04,
+        "type": "гипербола"
+      },
+      {
+        "eps": 0.0,
+        "discriminant": -0.0,
+        "type": "парабола"
+      },
+      {
+        "eps": 0.01,
+        "discriminant": -0.04,
+        "type": "эллипс"
+      },
+      {
+        "eps": 0.1,
+        "discriminant": -0.4,
+        "type": "эллипс"
+      },
+      {
+        "eps": 0.2,
+        "discriminant": -0.8,
+        "type": "эллипс"
+      }
+    ],
+    "threshold_note": "Тип меняется при переходе eps через 0 — граница неустойчива"
+  },
+  "exp8_vector_checks": {
+    "dot_ab": 3.0,
+    "cross_ab": [
+      -2.0,
+      2.0,
+      -1.0
+    ],
+    "triple_abc": -1.0,
+    "coplanar_abc": false,
+    "angle_ab_deg": 45.00000000000001,
+    "cross_perp_check": [
+      0.0,
+      0.0
+    ],
+    "lagrange_identity": [
+      9.0,
+      9.000000000000004
+    ]
+  }
+}
